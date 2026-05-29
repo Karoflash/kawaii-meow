@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <title>Kawaii Kattvärlden</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="floating-kitten" id="miniCat">
+    <div class="kitten-face">🐱</div>
+    <p>Mini Neko API</p>
+    <span>Klicka för fakta!</span>
+  </div>
+
+  <header class="hero">
+    <h1>🐱 Kawaii Kattvärlden</h1>
+    <p>En söt sida som hämtar riktiga kattfakta och kattraser från Cat Fact API.</p>
+
+    <div class="cats">
+      <img id="cat1" alt="Söt katt" />
+      <img id="cat2" alt="Söt katt" />
+      <img id="cat3" alt="Söt katt" />
+    </div>
+
+    <div class="sparkles">✨ 🐾 💖 🌸 😺 🌙</div>
+  </header>
+
+  <main class="page">
+    <section class="card">
+      <h2>💬 Cat Fact API-chat</h2>
+      <p>
+        Den här chatten kan inte svara på allt som en AI.
+        Den kan hämta kattfakta och information om kattraser från API:t.
+      </p>
+
+      <div id="chat">
+        <div class="msg bot">
+          Mjau! Jag använder Cat Fact API. Välj en knapp eller skriv "fakta" eller "raser" 🐾
+        </div>
+      </div>
+
+      <form id="form">
+        <input id="input" placeholder="Skriv: fakta, kort fakta, raser eller 10 raser..." />
+        <button>Hämta 💖</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>✨ Saker du kan fråga API:t</h2>
+      <p>Tryck på en knapp så hämtar sidan rätt data från API:t.</p>
+
+      <div class="question-grid">
+        <button class="example" data-action="fact">Ge mig en kattfakta</button>
+        <button class="example" data-action="shortFact">Ge mig en kort kattfakta</button>
+        <button class="example" data-action="facts">Visa flera kattfakta</button>
+        <button class="example" data-action="breeds">Visa kattraser</button>
+        <button class="example" data-action="manyBreeds">Visa 10 kattraser</button>
+        <button class="example" data-action="help">Vad kan jag fråga?</button>
+      </div>
+    </section>
+
+    <section class="card daily-card">
+      <h2>🎲 Slumpmässig kattfakta</h2>
+      <p id="randomFact">Klicka på knappen för att hämta en riktig kattfakta från API:t.</p>
+      <button id="factButton" class="big-button">Hämta kattfakta 🐾</button>
+    </section>
+
+    <section class="card">
+      <h2>📚 Fakta från API:t</h2>
+      <p>Klicka här för att ladda flera fakta direkt från Cat Fact API.</p>
+      <button id="loadFactsButton" class="big-button">Ladda flera fakta 📚</button>
+
+      <div id="apiFacts" class="facts-grid"></div>
+    </section>
+
+    <section class="card">
+      <h2>🌸 Kattraser från API:t</h2>
+      <p>Här kan du hämta kattraser med land, ursprung, päls och mönster.</p>
+      <button id="loadBreedsButton" class="big-button">Ladda kattraser 🐈</button>
+
+      <div id="apiBreeds" class="breed-grid"></div>
+    </section>
+
+    <section class="card">
+      <h2>🏆 Miniquiz</h2>
+      <p>Vad kan Cat Fact API't hämta på den här sidan?</p>
+
+      <div class="quiz-buttons">
+        <button class="quiz-answer" data-correct="false">Väder och nyheter</button>
+        <button class="quiz-answer" data-correct="true">Kattfakta och kattraser</button>
+        <button class="quiz-answer" data-correct="false">Matrecept och filmer</button>
+      </div>
+
+      <p id="quizResult"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Gjort med 💖, tassar och karos händer</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
